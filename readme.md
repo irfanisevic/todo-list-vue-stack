@@ -189,4 +189,3 @@ Possible improvements for this project:
 
 This project is open source and free to use for learning purposes.
 
-Kalau kamu mau, gue juga bisa bikin **README yang lebih “GitHub portfolio style”** (biasanya ada section **demo preview, architecture diagram, dan API flow**) supaya project ini keliatan **lebih profesional kalau dilihat recruiter atau developer lain**.
